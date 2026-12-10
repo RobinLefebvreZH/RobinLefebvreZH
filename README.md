@@ -15,6 +15,8 @@ I research Swiss financial law and blockchain. Each project below pairs a workin
 
 Also: [erc3643-platform](https://github.com/RobinLefebvreZH/erc3643-platform), an ERC-3643 security-token platform for Swiss real-world assets, live on Sepolia.
 
+And [Swissblocks](https://swissblocks.app), a real estate strategy game set in nine Swiss city centres rebuilt from official 3D data.
+
 The prototypes are unaudited research code that uses synthetic data on test networks only.
 
 [robin-lefebvre.com](https://robin-lefebvre.com) · [LinkedIn](https://www.linkedin.com/in/robin-lefebvre-a274342a3/)
