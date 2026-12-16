@@ -17,6 +17,6 @@ Also: [erc3643-platform](https://github.com/RobinLefebvreZH/erc3643-platform), a
 
 And [Swissblocks](https://swissblocks.app), a real estate strategy game set in nine Swiss city centres rebuilt from official 3D data.
 
-The prototypes are unaudited research code that uses synthetic data on test networks only.
+The prototypes are based on audited research code that uses synthetic data on test networks only.
 
 [robin-lefebvre.com](https://robin-lefebvre.com) · [LinkedIn](https://www.linkedin.com/in/robin-lefebvre-a274342a3/)
